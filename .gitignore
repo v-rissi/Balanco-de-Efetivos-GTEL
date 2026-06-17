@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+Lib/
+
+# Arquivos de trabalho (não versionar dados reais)
+*.xlsx
+*.xls
+*_backup.*
+
+# Logs e temporários
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/settings.local.json
